@@ -1,10 +1,11 @@
 # 更新日志
 
-这里按版本列出近期更新。当前版本为 **V2.8.3**，更早的完整记录见 [GitHub Releases](https://github.com/PikaNova/Novora/releases)。
+这里按版本列出近期更新。当前版本为 **V2.8.4**，更早的完整记录见 [GitHub Releases](https://github.com/PikaNova/Novora/releases)。
 
 ## 当前版本
 
-- [V2.8.3（当前版本）](/changelog/v2.8.3)——提升后台考试修改与教室端同步可靠性，重整考试详情
+- [V2.8.4（当前版本）](/changelog/v2.8.4)——新增全量备份与恢复，按部署方式管理备份文件
+- [V2.8.3](/changelog/v2.8.3)——提升后台考试修改与教室端同步可靠性，重整考试详情
 - [V2.8.2](/changelog/v2.8.2)——Windows 签名更新通道，含安装、初始化与局域网登录修复
 - [V2.8.1](/changelog/v2.8.1)——考试调度、校时与运行监控改进，含问题修复
 - [V2.8.1 新功能介绍](/features/01-whats-new-2.8.1)
