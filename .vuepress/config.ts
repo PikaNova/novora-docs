@@ -589,6 +589,7 @@ export default defineUserConfig({
     copyright: '内容基于 Novora V2.8.4 整理',
     displayFooter: true,
     plugins: {
+      activeHeaderLinks: false,
       slimsearch: true,
       sitemap: {
         hostname: 'https://docs.novorahub.top',
