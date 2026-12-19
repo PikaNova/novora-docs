@@ -1,6 +1,6 @@
-# Novora VitePress 文档
+# Novora 文档站
 
-这是一套可独立运行的 VitePress 文档站，内容以 Novora **V2.8.0** 为基准，包含：
+这是一套基于 VuePress 2 和 vuepress-theme-hope 的文档站，内容以 Novora **V2.8.4** 为基准，包含：
 
 - **快速开始**：五分钟上手部署 + 部署完的第一个小时 + 开发者入门 + 术语表
 - **部署主线**：开始之前 4 篇 + Vercel 云端 9 篇 + 本地/内网 6 篇 + 迁移与网络 3 篇
@@ -12,12 +12,12 @@
 - **更新日志**：V2.8.0 起（含 V2.7.4–V2.7.6 修补批次）
 - **附录**：故障排查、本地开发、ClassIsland 速查、Functions 区域、版本兼容、错误信息对照表
 
-文档地址 <https://docs.pikachu2026.space>
+文档地址 <https://docs.novorahub.top>
 
 **官方问题反馈与部署交流群：`1067566386`**
 
 - [选择部署方式](./guide/00-deploy-paths.md)
-- [V2.8.0 新功能速览](./features/00-whats-new.md)
+- [V2.8.4 更新日志](./changelog/v2.8.4.md)
 - [创建 Vercel Deploy Hook 并填写环境变量](./guide/vercel/04-environment.md#创建-deploy-hook正式部署必做)
 - [Vercel 日常维护与回滚](./guide/vercel/09-maintenance.md)
 - [本地更新与维护](./guide/local/06-maintenance.md)
@@ -31,7 +31,7 @@ npm install
 npm run docs:dev
 ```
 
-浏览器打开终端显示的本地地址，默认通常为 `http://localhost:5173`。
+浏览器打开终端显示的本地地址，VuePress 默认通常为 `http://localhost:8080`。
 
 ## 生产构建
 
@@ -39,7 +39,7 @@ npm run docs:dev
 npm run build
 ```
 
-构建结果位于 `.vitepress/dist`。如需本地检查构建结果：
+构建结果位于 `.vuepress/dist`。如需在本地检查生产构建：
 
 ```bash
 npm run docs:preview
@@ -51,19 +51,19 @@ npm run docs:preview
 
 ```text
 Build Command: npm run build
-Output Directory: .vitepress/dist
+Output Directory: .vuepress/dist
 ```
 
 将仓库导入 Vercel 后直接部署即可。如果旧项目部署成功后显示 Vercel 404，请执行：
 
 1. 把本仓库新增的 `vercel.json` 和 `package.json` 提交到 GitHub；
 2. 打开 Vercel 项目的 **Settings → Build and Deployment**；
-3. 确认 Output Directory 是 `.vitepress/dist`，不是 `dist`；
+3. 确认 Output Directory 是 `.vuepress/dist`，不是 `dist`；
 4. 回到 **Deployments**，对最新提交执行 Redeploy；
 5. 重新部署时可取消使用旧 Build Cache。
 
-构建日志中的 `Ignored build scripts: esbuild` 警告不是此次 404 的原因；只要后续出现 `build complete` 和 `Deployment completed`，应继续检查发布输出目录。
+本地构建完成后会在 `.vuepress/dist` 生成静态站点。
 
-## 导入现有 VitePress
+## 文档配置
 
-如果已有文档站，可合并 `guide`、`appendix` 和 `public` 目录，再把 `.vitepress/config.mts` 中的导航及侧边栏项目合并到现有配置。不要直接覆盖已有配置。
+文档内容位于仓库根目录；站点配置在 `.vuepress/config.ts`，首页布局在 `index.md`。Vercel 部署输出目录由 `vercel.json` 固定为 `.vuepress/dist`。

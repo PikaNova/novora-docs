@@ -1,3 +1,4 @@
+// Legacy VitePress config retained as a migration reference. Active config: .vuepress/config.ts.
 import { defineConfig } from 'vitepress'
 
 /** 只保留旧地址用的「页面已迁移」跳转页，以及 404 页：都不该进站点地图。 */
@@ -22,7 +23,7 @@ export default defineConfig({
   // README 是仓库说明（面向改文档的人），不当作读者页面发布。
   srcExclude: ['README.md'],
   sitemap: {
-    hostname: 'https://docs.pikachu2026.space',
+    hostname: 'https://docs.novorahub.top',
     // 站点地图只放真正的正文页：404 与「页面已迁移」的跳转页会被搜索引擎当成薄内容收录。
     // 注意 items 里的 url 是相对路径（如 "404"、"guide/vercel/01-source-code"）。
     transformItems: (items) =>

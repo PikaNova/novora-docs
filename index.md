@@ -1,24 +1,17 @@
 ---
-layout: home
-
-hero:
-  name: Novora
-  text: Novora 部署与使用文档
-  tagline: 从部署、初始化到考试安排、设备管理和日常维护，按实际操作查找步骤。
-  image:
-    src: /icon-192.png
-    alt: Novora
-  actions:
-    - theme: brand
-      text: 开始部署
-      link: /guide/01-introduction
-    - theme: alt
-      text: 学习功能
-      link: /features/01-feature-overview
-    - theme: alt
-      text: Fork 作者仓库
-      link: https://github.com/PikaNova/Novora/fork
-
+home: true
+heroText: Novora
+tagline: 从部署、初始化到考试安排、设备管理和日常维护，按实际操作查找步骤。
+heroImage: /icon-192.png
+heroAlt: Novora
+actions:
+  - type: primary
+    text: 开始部署
+    link: /guide/01-introduction
+  - text: 学习功能
+    link: /features/01-feature-overview
+  - text: Fork 作者仓库
+    link: https://github.com/PikaNova/Novora/fork
 features:
   - title: 官方交流群 1067566386
     details: 部署和使用问题可入群咨询。请携带错误提示与 Request ID，不要发送密码、连接串、Deploy Hook 或恢复密钥。
