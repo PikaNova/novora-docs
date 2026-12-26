@@ -6,7 +6,7 @@ export default defineUserConfig({
   bundler: webpackBundler(),
   lang: 'zh-CN',
   title: 'Novora 部署文档',
-  description: 'Novora 从零部署、功能使用、管理员手册与维护指南（当前版本 V2.8.4）',
+  description: 'Novora 从零部署、功能使用、管理员手册与维护指南（当前版本 V2.8.5）',
   pagePatterns: ['**/*.md', '!.vuepress', '!.vitepress', '!node_modules', '!README.md'],
   dest: '.vuepress/dist',
   public: 'public',
@@ -163,15 +163,11 @@ export default defineUserConfig({
         "link": "/changelog"
       },
       {
-        "text": "V2.6.01",
-        "link": "/changelog/v2.6.0-v2.8.0.md"
-      },
-      {
-        "text": "V2.8.5",
+        "text": "V2.8.5（当前版本）",
         "link": "/changelog/v2.8.5"
       },
       {
-        "text": "V2.8.4（当前版本）",
+        "text": "V2.8.4",
         "link": "/changelog/v2.8.4"
       },
       {
@@ -187,40 +183,8 @@ export default defineUserConfig({
         "link": "/changelog/v2.8.1"
       },
       {
-        "text": "V2.8.0",
-        "link": "/changelog/v2.8.0"
-      },
-      {
-        "text": "V2.7.4 – V2.7.6",
-        "link": "/changelog/v2.7.4-v2.7.6"
-      },
-      {
-        "text": "V2.7.3",
-        "link": "/changelog/v2.7.3"
-      },
-      {
-        "text": "V2.7.2",
-        "link": "/changelog/v2.7.2"
-      },
-      {
-        "text": "V2.7.1",
-        "link": "/changelog/v2.7.1"
-      },
-      {
-        "text": "V2.7.0",
-        "link": "/changelog/v2.7.0"
-      },
-      {
-        "text": "V2.6.2",
-        "link": "/changelog/v2.6.2"
-      },
-      {
-        "text": "V2.6.1",
-        "link": "/changelog/v2.6.1"
-      },
-      {
-        "text": "V2.6.0",
-        "link": "/changelog/v2.6.0"
+        "text": "V2.6.0 – V2.8.0 历史汇总",
+        "link": "/changelog/v2.6.0-v2.8.0"
       }
     ]
   },
@@ -595,7 +559,7 @@ export default defineUserConfig({
     lastUpdated: true,
     pageInfo: ['Date', 'ReadingTime'],
     footer: 'Novora 部署与维护文档',
-    copyright: '内容基于 Novora V2.8.4 整理',
+    copyright: '内容基于 Novora V2.8.5 整理',
     displayFooter: true,
     plugins: {
       activeHeaderLinks: false,
