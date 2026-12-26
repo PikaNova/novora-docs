@@ -16,6 +16,7 @@ export default defineUserConfig({
     ['meta', { name: 'theme-color', content: '#b42318' }],
   ],
   theme: hopeTheme({
+    hostname: 'https://docs.novorahub.top',
     logo: '/icon-192.png',
     navbarTitle: 'Novora 文档',
     sidebarSorter: 'filename',
@@ -160,6 +161,14 @@ export default defineUserConfig({
       {
         "text": "更新日志",
         "link": "/changelog"
+      },
+      {
+        "text": "V2.6.01",
+        "link": "/changelog/v2.6.0-v2.8.0.md"
+      },
+      {
+        "text": "V2.8.5",
+        "link": "/changelog/v2.8.5"
       },
       {
         "text": "V2.8.4（当前版本）",
