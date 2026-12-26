@@ -1,0 +1,13 @@
+:root {
+  --vp-c-accent: #8a6500;
+  --vp-c-accent-bg: #8a6500;
+  --vp-c-accent-hover: #6f5100;
+  --vp-c-accent-soft: #ffc21a24;
+}
+
+[data-theme='dark'] {
+  --vp-c-accent: #ffc21a;
+  --vp-c-accent-bg: #dca400;
+  --vp-c-accent-hover: #ffd45e;
+  --vp-c-accent-soft: #ffc21a29;
+}

@@ -5,7 +5,7 @@ import { webpackBundler } from '@vuepress/bundler-webpack'
 export default defineUserConfig({
   bundler: webpackBundler(),
   lang: 'zh-CN',
-  title: 'Novora 部署文档',
+  title: 'Novora 文档',
   description: 'Novora 从零部署、功能使用、管理员手册与维护指南（当前版本 V2.8.5）',
   pagePatterns: ['**/*.md', '!.vuepress', '!.vitepress', '!node_modules', '!README.md'],
   dest: '.vuepress/dist',
@@ -13,12 +13,13 @@ export default defineUserConfig({
   head: [
     ['link', { rel: 'icon', href: '/icon-192.png' }],
     ['link', { rel: 'stylesheet', href: '/theme-hope.css' }],
-    ['meta', { name: 'theme-color', content: '#b42318' }],
+    ['link', { rel: 'stylesheet', href: '/theme-brand.css' }],
+    ['meta', { name: 'theme-color', content: '#ffc21a' }],
   ],
   theme: hopeTheme({
     hostname: 'https://docs.novorahub.top',
     logo: '/icon-192.png',
-    navbarTitle: 'Novora 文档',
+    navbarTitle: 'NOVORA / DOCS',
     sidebarSorter: 'filename',
     navbar: [
   {
@@ -28,14 +29,6 @@ export default defineUserConfig({
   {
     "text": "快速开始",
     "link": "/start/"
-  },
-  {
-    "text": "新功能",
-    "link": "/features/01-whats-new-2.8.1"
-  },
-  {
-    "text": "效果预览",
-    "link": "/effect/01-index"
   },
   {
     "text": "部署",
@@ -52,10 +45,6 @@ export default defineUserConfig({
   {
     "text": "常见问题",
     "link": "/faq/"
-  },
-  {
-    "text": "集成",
-    "link": "/integrations/"
   },
   {
     "text": "更新日志",
