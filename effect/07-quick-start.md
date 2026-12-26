@@ -22,5 +22,5 @@
 
 ## 相关文档
 
-- 快速考试说明：[其他功能 · 快速开始考试](/features/10-other-features#快速开始考试)
-- 临时考试与正式考试的区别：[考试与周测](/faq/02-exams)
+- 正式考试界面：[大型考试](/effect/04-major-exam)
+- 教室设备配置：[设备与班级绑定](/configuration/02-device-binding)

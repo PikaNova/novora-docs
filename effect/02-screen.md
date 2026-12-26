@@ -52,7 +52,7 @@ V2.8.0 起，学校下发的考试公告会在大屏上以**独立窗口**显示
 所以刚发出去时回执率低是正常的，等大屏翻到这一页才会涨。
 
 公告由管理员在后台下发，范围可选全校、指定年级或指定班级，发出后 1 分钟内更新。
-详见[大型考试 · 考试公告下发](/features/03-major-module)。
+相关界面见[大型考试预览](/effect/04-major-exam)。
 
 ## 全屏提示与退出入口
 
@@ -62,8 +62,7 @@ V2.8.0 起，学校下发的考试公告会在大屏上以**独立窗口**显示
 
 ## 相关文档
 
-- 功能说明：[其他功能 · 快速开始考试](/features/10-other-features#快速开始考试)
-- 公告下发：[大型考试 · 考试公告下发](/features/03-major-module)
-- 提醒与全屏：[提醒设置](/features/15-notifications)
-- 大屏不更新怎么排查：[设备与大屏](/faq/03-devices)
-- 本地设置与班级绑定：[其他功能](/features/10-other-features#班级选择和本地设置)
+- 快速考试界面：[快速考试](/effect/07-quick-start)
+- 教室设备归属：[设备与班级绑定](/configuration/02-device-binding)
+- 大屏外观与字体：[外观、主题与品牌](/configuration/05-theme-brand)
+- 数据没有及时更新：[数据同步与离线配置](/configuration/01-data-sync)

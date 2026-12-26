@@ -22,6 +22,6 @@
 
 ## 相关文档
 
-- 模块说明：[周测计划](/features/04-weekly-module)
-- 完整操作教程：[创建一场周测](/features/09-create-weekly-test)
-- 常见疑问：[考试与周测](/faq/02-exams)
+- 班级结构配置：[年级与班级配置](/configuration/04-classes)
+- 多设备修改与同步：[数据同步与离线配置](/configuration/01-data-sync)
+- 页面或接口报错：[故障排查](/appendix/a-troubleshooting)

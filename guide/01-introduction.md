@@ -88,4 +88,4 @@ GitHub、Vercel 和 Neon 都提供免费方案，适合测试、小规模使用�
 
 [下一章：部署原理 →](/guide/02-architecture)
 
-已经部署完成的用户可以直接阅读[功能总览](/features/01-feature-overview)。
+已经部署完成的用户可以继续完成[系统配置](/configuration/)，或先查看[效果预览](/effect/01-index)。

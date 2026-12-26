@@ -2,11 +2,26 @@ import { defineUserConfig } from 'vuepress'
 import { hopeTheme } from 'vuepress-theme-hope'
 import { webpackBundler } from '@vuepress/bundler-webpack'
 
+const effectPages = [
+  ['1. 首页', '/effect/01-index'],
+  ['2. 考试大屏', '/effect/02-screen'],
+  ['3. 后台总览', '/effect/03-admin'],
+  ['4. 大型考试', '/effect/04-major-exam'],
+  ['5. 周测计划', '/effect/05-weekly'],
+  ['6. 批量与导入', '/effect/06-batch-import'],
+  ['7. 快速考试', '/effect/07-quick-start'],
+  ['8. PDF 导出', '/effect/08-pdf'],
+  ['9. 设备与用户', '/effect/09-devices-users'],
+  ['10. 设置与更新', '/effect/10-settings-update'],
+  ['11. ClassIsland', '/effect/11-classisland'],
+  ['12. 考试记录管理', '/effect/12-exam-records'],
+].map(([text, link]) => ({ text, link }))
+
 export default defineUserConfig({
   bundler: webpackBundler(),
   lang: 'zh-CN',
   title: 'Novora 文档',
-  description: 'Novora 从零部署、功能使用、管理员手册与维护指南（当前版本 V2.8.5）',
+  description: 'Novora 部署、系统配置、升级维护与故障排查文档',
   pagePatterns: ['**/*.md', '!.vuepress', '!.vitepress', '!node_modules', '!README.md'],
   dest: '.vuepress/dist',
   public: 'public',
@@ -22,552 +37,190 @@ export default defineUserConfig({
     navbarTitle: 'NOVORA / DOCS',
     sidebarSorter: 'filename',
     navbar: [
-  {
-    "text": "首页",
-    "link": "/"
-  },
-  {
-    "text": "快速开始",
-    "link": "/start/"
-  },
-  {
-    "text": "部署",
-    "link": "/guide/00-deploy-paths"
-  },
-  {
-    "text": "功能使用",
-    "link": "/features/01-feature-overview"
-  },
-  {
-    "text": "管理员手册",
-    "link": "/admin/"
-  },
-  {
-    "text": "常见问题",
-    "link": "/faq/"
-  },
-  {
-    "text": "更新日志",
-    "link": "/changelog"
-  },
-  {
-    "text": "项目仓库",
-    "link": "https://github.com/PikaNova/Novora"
-  }
-],
+      { text: '首页', link: '/' },
+      { text: '部署', link: '/guide/00-deploy-paths' },
+      { text: '系统配置', link: '/configuration/' },
+      { text: '效果预览', link: '/effect/01-index' },
+      { text: '维护与排错', link: '/appendix/a-troubleshooting' },
+      { text: '更新日志', link: '/changelog' },
+      { text: 'GitHub', link: 'https://github.com/PikaNova/Novora' },
+    ],
     sidebar: [
-  {
-    "text": "开始这里",
-    "collapsible": true,
-    "expanded": true,
-    "children": [
       {
-        "text": "快速开始",
-        "link": "/start/"
+        text: '开始这里',
+        collapsible: true,
+        expanded: true,
+        children: [
+          { text: '快速开始', link: '/start/' },
+          { text: '1. 五分钟上手部署', link: '/start/01-quick-deploy' },
+          { text: '2. 部署后的检查清单', link: '/start/02-first-hour' },
+        ],
+      },
+      {
+        text: '部署：开始之前',
+        collapsible: true,
+        expanded: true,
+        children: [
+          { text: '0. 选择部署方式', link: '/guide/00-deploy-paths' },
+          { text: '1. 项目介绍', link: '/guide/01-introduction' },
+          { text: '2. 部署原理', link: '/guide/02-architecture' },
+          { text: '3. 部署前准备', link: '/guide/03-prerequisites' },
+        ],
+      },
+      {
+        text: '部署：Vercel 云端',
+        collapsible: true,
+        children: [
+          { text: '1. 获取项目源码', link: '/guide/vercel/01-source-code' },
+          { text: '2. 创建 Neon 数据库', link: '/guide/vercel/02-neon' },
+          { text: '3. 配置 Vercel 项目', link: '/guide/vercel/03-vercel' },
+          { text: '4. 配置环境变量', link: '/guide/vercel/04-environment' },
+          { text: '5. 首次部署与绑定域名', link: '/guide/vercel/05-first-deploy' },
+          { text: '6. 首次登录和初始化', link: '/guide/vercel/06-initialization' },
+          { text: '7. 部署验收', link: '/guide/vercel/07-acceptance' },
+          { text: '8. 正式上线', link: '/guide/vercel/08-production' },
+          { text: '9. 日常维护', link: '/guide/vercel/09-maintenance' },
+        ],
+      },
+      {
+        text: '部署：本地 / 内网',
+        collapsible: true,
+        children: [
+          { text: '1. 本地部署总览', link: '/guide/local/01-overview' },
+          { text: '2. Docker Compose 部署', link: '/guide/local/02-docker' },
+          { text: '3. 无 Docker 部署', link: '/guide/local/03-node' },
+          { text: '4. 反向代理与 HTTPS', link: '/guide/local/04-reverse-proxy' },
+          { text: '5. 初始化与验收', link: '/guide/local/05-acceptance' },
+          { text: '6. 更新与维护', link: '/guide/local/06-maintenance' },
+        ],
+      },
+      {
+        text: '部署：Windows 与网络',
+        collapsible: true,
+        children: [
+          { text: 'Windows 控制中心', link: '/guide/windows/01-control-center' },
+          { text: '迁移与更换部署方式', link: '/guide/04-migration' },
+          { text: '中国大陆访问与加速', link: '/guide/network/01-cn-access' },
+        ],
+      },
+      {
+        text: '系统配置',
+        collapsible: true,
+        expanded: true,
+        children: [
+          { text: '配置总览', link: '/configuration/' },
+          { text: '1. 数据同步与离线', link: '/configuration/01-data-sync' },
+          { text: '2. 设备与班级绑定', link: '/configuration/02-device-binding' },
+          { text: '3. 账号与权限', link: '/configuration/03-accounts-permissions' },
+          { text: '4. 年级与班级', link: '/configuration/04-classes' },
+          { text: '5. 外观、主题与品牌', link: '/configuration/05-theme-brand' },
+        ],
+      },
+      {
+        text: '效果预览',
+        collapsible: true,
+        children: effectPages,
+      },
+      {
+        text: 'ClassIsland 与开发',
+        collapsible: true,
+        children: [
+          { text: '集成总览', link: '/integrations/' },
+          { text: '1. ClassIsland 插件总览', link: '/integrations/classisland/01-overview' },
+          { text: '2. 配对与设备绑定', link: '/integrations/classisland/02-pairing' },
+          { text: '3. 接口与兼容', link: '/integrations/classisland/03-api' },
+          { text: '4. 插件问题排查', link: '/integrations/classisland/04-faq' },
+          { text: '考试数据接口', link: '/integrations/02-api' },
+          { text: '本地开发环境', link: '/appendix/b-local-development' },
+        ],
+      },
+      {
+        text: '维护与排错',
+        collapsible: true,
+        expanded: true,
+        children: [
+          { text: '备份与恢复', link: '/guide/05-backup' },
+          { text: '故障排查', link: '/appendix/a-troubleshooting' },
+          { text: '错误信息对照表', link: '/appendix/f-error-reference' },
+          { text: '版本兼容与升级', link: '/appendix/e-version-compatibility' },
+          { text: 'Functions 迁移到新加坡', link: '/appendix/d-singapore-functions' },
+        ],
+      },
+      {
+        text: '更新日志',
+        collapsible: true,
+        children: [{ text: '版本记录', link: '/changelog' }],
       },
-      {
-        "text": "1. 五分钟上手部署",
-        "link": "/start/01-quick-deploy"
-      },
-      {
-        "text": "2. 部署完的第一个小时",
-        "link": "/start/02-first-hour"
-      },
-      {
-        "text": "3. 项目快速入门（开发者）",
-        "link": "/start/03-contributor"
-      },
-      {
-        "text": "4. 术语表",
-        "link": "/start/04-glossary"
-      },
-      {
-        "text": "5. 老师视角：怎么看考试安排",
-        "link": "/start/05-teacher"
-      }
-    ]
-  },
-  {
-    "text": "项目效果预览",
-    "collapsible": true,
-    "expanded": true,
-    "children": [
-      {
-        "text": "1. 首页",
-        "link": "/effect/01-index"
-      },
-      {
-        "text": "2. 考试大屏",
-        "link": "/effect/02-screen"
-      },
-      {
-        "text": "3. 后台总览",
-        "link": "/effect/03-admin"
-      },
-      {
-        "text": "4. 大型考试",
-        "link": "/effect/04-major-exam"
-      },
-      {
-        "text": "5. 周测计划",
-        "link": "/effect/05-weekly"
-      },
-      {
-        "text": "6. 批量与导入",
-        "link": "/effect/06-batch-import"
-      },
-      {
-        "text": "7. 快速考试",
-        "link": "/effect/07-quick-start"
-      },
-      {
-        "text": "8. PDF 导出",
-        "link": "/effect/08-pdf"
-      },
-      {
-        "text": "9. 设备与用户",
-        "link": "/effect/09-devices-users"
-      },
-      {
-        "text": "10. 设置与更新",
-        "link": "/effect/10-settings-update"
-      },
-      {
-        "text": "11. ClassIsland",
-        "link": "/effect/11-classisland"
-      },
-      {
-        "text": "12. 考试记录管理",
-        "link": "/effect/12-exam-records"
-      }
-    ]
-  },
-  {
-    "text": "更新日志",
-    "collapsible": true,
-    "expanded": true,
-    "children": [
-      {
-        "text": "更新日志",
-        "link": "/changelog"
-      },
-      {
-        "text": "V2.8.5（当前版本）",
-        "link": "/changelog/v2.8.5"
-      },
-      {
-        "text": "V2.8.4",
-        "link": "/changelog/v2.8.4"
-      },
-      {
-        "text": "V2.8.3",
-        "link": "/changelog/v2.8.3"
-      },
-      {
-        "text": "V2.8.2",
-        "link": "/changelog/v2.8.2"
-      },
-      {
-        "text": "V2.8.1",
-        "link": "/changelog/v2.8.1"
-      },
-      {
-        "text": "V2.6.0 – V2.8.0 历史汇总",
-        "link": "/changelog/v2.6.0-v2.8.0"
-      }
-    ]
-  },
-  {
-    "text": "部署：开始之前",
-    "collapsible": true,
-    "expanded": true,
-    "children": [
-      {
-        "text": "0. 选择部署方式",
-        "link": "/guide/00-deploy-paths"
-      },
-      {
-        "text": "1. 项目介绍",
-        "link": "/guide/01-introduction"
-      },
-      {
-        "text": "2. 部署原理",
-        "link": "/guide/02-architecture"
-      },
-      {
-        "text": "3. 部署前准备",
-        "link": "/guide/03-prerequisites"
-      }
-    ]
-  },
-  {
-    "text": "部署：Vercel 云端",
-    "collapsible": true,
-    "expanded": true,
-    "children": [
-      {
-        "text": "1. 获取项目源码",
-        "link": "/guide/vercel/01-source-code"
-      },
-      {
-        "text": "2. 创建 Neon 数据库",
-        "link": "/guide/vercel/02-neon"
-      },
-      {
-        "text": "3. 配置 Vercel 项目",
-        "link": "/guide/vercel/03-vercel"
-      },
-      {
-        "text": "4. 配置环境变量",
-        "link": "/guide/vercel/04-environment"
-      },
-      {
-        "text": "5. 首次部署与绑定域名",
-        "link": "/guide/vercel/05-first-deploy"
-      },
-      {
-        "text": "6. 首次登录和初始化",
-        "link": "/guide/vercel/06-initialization"
-      },
-      {
-        "text": "7. 部署验收",
-        "link": "/guide/vercel/07-acceptance"
-      },
-      {
-        "text": "8. 正式上线",
-        "link": "/guide/vercel/08-production"
-      },
-      {
-        "text": "9. 日常维护",
-        "link": "/guide/vercel/09-maintenance"
-      }
-    ]
-  },
-  {
-    "text": "部署：本地 / 内网",
-    "collapsible": true,
-    "expanded": true,
-    "children": [
-      {
-        "text": "1. 本地部署总览",
-        "link": "/guide/local/01-overview"
-      },
-      {
-        "text": "2. Docker Compose 部署",
-        "link": "/guide/local/02-docker"
-      },
-      {
-        "text": "3. 无 Docker 部署",
-        "link": "/guide/local/03-node"
-      },
-      {
-        "text": "4. 反向代理与 HTTPS",
-        "link": "/guide/local/04-reverse-proxy"
-      },
-      {
-        "text": "5. 初始化与验收",
-        "link": "/guide/local/05-acceptance"
-      },
-      {
-        "text": "6. 更新与维护",
-        "link": "/guide/local/06-maintenance"
-      }
-    ]
-  },
-  {
-    "text": "部署：Windows 安装包",
-    "collapsible": true,
-    "expanded": true,
-    "children": [
-      {
-        "text": "Windows 控制中心：安装、使用与维护",
-        "link": "/guide/windows/01-control-center"
-      }
-    ]
-  },
-  {
-    "text": "部署：迁移与网络",
-    "collapsible": true,
-    "expanded": true,
-    "children": [
-      {
-        "text": "迁移与更换部署方式",
-        "link": "/guide/04-migration"
-      },
-      {
-        "text": "备份与恢复操作",
-        "link": "/guide/05-backup"
-      },
-      {
-        "text": "中国大陆访问与加速",
-        "link": "/guide/network/01-cn-access"
-      }
-    ]
-  },
-  {
-    "text": "功能使用",
-    "collapsible": true,
-    "expanded": true,
-    "children": [
-      {
-        "text": "V2.8.1 新功能介绍",
-        "link": "/features/01-whats-new-2.8.1"
-      },
-      {
-        "text": "V2.8.0 新功能速览",
-        "link": "/features/00-whats-new"
-      },
-      {
-        "text": "功能总览",
-        "link": "/features/01-feature-overview"
-      },
-      {
-        "text": "1. 运行总览",
-        "link": "/features/02-overview-module"
-      },
-      {
-        "text": "2. 大型考试",
-        "link": "/features/03-major-module"
-      },
-      {
-        "text": "3. 周测计划",
-        "link": "/features/04-weekly-module"
-      },
-      {
-        "text": "4. 年级与班级",
-        "link": "/features/05-classes-module"
-      },
-      {
-        "text": "5. 设备管理",
-        "link": "/features/06-devices-module"
-      },
-      {
-        "text": "6. 用户与权限",
-        "link": "/features/07-users-module"
-      },
-      {
-        "text": "创建一场大型考试",
-        "link": "/features/08-create-major-exam"
-      },
-      {
-        "text": "创建一场周测",
-        "link": "/features/09-create-weekly-test"
-      },
-      {
-        "text": "其他功能",
-        "link": "/features/10-other-features"
-      },
-      {
-        "text": "数据同步与离线行为",
-        "link": "/features/11-data-sync"
-      },
-      {
-        "text": "管理设备与绑定",
-        "link": "/features/12-manage-devices"
-      },
-      {
-        "text": "管理账号与角色",
-        "link": "/features/13-manage-accounts"
-      },
-      {
-        "text": "维护年级与班级",
-        "link": "/features/14-manage-classes"
-      },
-      {
-        "text": "提醒设置",
-        "link": "/features/15-notifications"
-      },
-      {
-        "text": "公告与使用文档",
-        "link": "/features/16-announcements"
-      }
-    ]
-  },
-  {
-    "text": "管理员手册",
-    "collapsible": true,
-    "expanded": true,
-    "children": [
-      {
-        "text": "手册说明",
-        "link": "/admin/"
-      },
-      {
-        "text": "1. 超级管理员",
-        "link": "/admin/01-super-admin"
-      },
-      {
-        "text": "2. 年级管理员",
-        "link": "/admin/02-grade-admin"
-      },
-      {
-        "text": "3. 班级管理员",
-        "link": "/admin/03-class-admin"
-      },
-      {
-        "text": "4. 班级访客",
-        "link": "/admin/04-class-guest"
-      },
-      {
-        "text": "5. 学期切换清单",
-        "link": "/admin/05-semester-checklist"
-      },
-      {
-        "text": "6. 外观、主题与品牌",
-        "link": "/admin/06-theme"
-      },
-      {
-        "text": "7. 教室设备日常运维",
-        "link": "/admin/07-classroom-ops"
-      }
-    ]
-  },
-  {
-    "text": "常见问题",
-    "collapsible": true,
-    "expanded": true,
-    "children": [
-      {
-        "text": "常见问题速查",
-        "link": "/faq/"
-      },
-      {
-        "text": "快问快答",
-        "link": "/faq/00-quick-answers"
-      },
-      {
-        "text": "账号与权限",
-        "link": "/faq/01-accounts"
-      },
-      {
-        "text": "考试与周测",
-        "link": "/faq/02-exams"
-      },
-      {
-        "text": "设备与大屏",
-        "link": "/faq/03-devices"
-      },
-      {
-        "text": "部署与更新",
-        "link": "/faq/04-deploy"
-      },
-      {
-        "text": "数据与备份",
-        "link": "/faq/05-data"
-      }
-    ]
-  },
-  {
-    "text": "集成与 API",
-    "collapsible": true,
-    "expanded": true,
-    "children": [
-      {
-        "text": "集成总览",
-        "link": "/integrations/"
-      },
-      {
-        "text": "1. 插件总览",
-        "link": "/integrations/classisland/01-overview"
-      },
-      {
-        "text": "2. 配对与设备绑定",
-        "link": "/integrations/classisland/02-pairing"
-      },
-      {
-        "text": "3. 接口与兼容",
-        "link": "/integrations/classisland/03-api"
-      },
-      {
-        "text": "4. 插件常见问题",
-        "link": "/integrations/classisland/04-faq"
-      },
-      {
-        "text": "考试数据接口",
-        "link": "/integrations/02-api"
-      }
-    ]
-  },
-  {
-    "text": "场景演练",
-    "collapsible": true,
-    "expanded": true,
-    "children": [
-      {
-        "text": "演练总览",
-        "link": "/playbooks/"
-      },
-      {
-        "text": "1. 第一次全校上线",
-        "link": "/playbooks/01-go-live"
-      },
-      {
-        "text": "2. 考试当天",
-        "link": "/playbooks/02-exam-day"
-      },
-      {
-        "text": "3. 假期与开学",
-        "link": "/playbooks/03-holiday"
-      }
-    ]
-  },
-  {
-    "text": "附录",
-    "collapsible": true,
-    "expanded": true,
-    "children": [
-      {
-        "text": "A. 故障排查",
-        "link": "/appendix/a-troubleshooting"
-      },
-      {
-        "text": "B. 本地开发",
-        "link": "/appendix/b-local-development"
-      },
-      {
-        "text": "C. ClassIsland 插件",
-        "link": "/appendix/c-classisland"
-      },
-      {
-        "text": "D. Functions 迁移到新加坡",
-        "link": "/appendix/d-singapore-functions"
-      },
-      {
-        "text": "E. 版本兼容与升级",
-        "link": "/appendix/e-version-compatibility"
-      },
-      {
-        "text": "F. 错误信息对照表",
-        "link": "/appendix/f-error-reference"
-      }
-    ]
-  }
-],
+    ],
     repo: 'PikaNova/Novora',
     toc: { levels: [2, 3] },
     lastUpdated: true,
     pageInfo: ['Date', 'ReadingTime'],
-    footer: 'Novora 部署与维护文档',
-    copyright: '内容基于 Novora V2.8.5 整理',
+    footer: 'Novora 部署、配置与维护文档',
+    copyright: 'Novora 官方项目文档',
     displayFooter: true,
     plugins: {
       activeHeaderLinks: false,
       slimsearch: true,
+      redirect: {
+        config: {
+          '/admin/': '/configuration/',
+          '/admin/01-super-admin': '/configuration/03-accounts-permissions',
+          '/admin/02-grade-admin': '/configuration/03-accounts-permissions',
+          '/admin/03-class-admin': '/configuration/03-accounts-permissions',
+          '/admin/04-class-guest': '/configuration/03-accounts-permissions',
+          '/admin/05-semester-checklist': '/configuration/04-classes',
+          '/admin/06-theme': '/configuration/05-theme-brand',
+          '/admin/07-classroom-ops': '/configuration/02-device-binding',
+          '/features/': '/configuration/',
+          '/features/00-whats-new': '/changelog/v2.8.0',
+          '/features/01-whats-new-2.8.1': '/changelog/v2.8.1',
+          '/features/01-feature-overview': '/effect/01-index',
+          '/features/02-overview-module': '/effect/03-admin',
+          '/features/03-major-module': '/effect/04-major-exam',
+          '/features/04-weekly-module': '/effect/05-weekly',
+          '/features/05-classes-module': '/configuration/04-classes',
+          '/features/06-devices-module': '/configuration/02-device-binding',
+          '/features/07-users-module': '/configuration/03-accounts-permissions',
+          '/features/08-create-major-exam': '/effect/04-major-exam',
+          '/features/09-create-weekly-test': '/effect/05-weekly',
+          '/features/10-other-features': '/effect/01-index',
+          '/features/11-data-sync': '/configuration/01-data-sync',
+          '/features/12-manage-devices': '/configuration/02-device-binding',
+          '/features/13-manage-accounts': '/configuration/03-accounts-permissions',
+          '/features/14-manage-classes': '/configuration/04-classes',
+          '/features/15-notifications': '/effect/02-screen',
+          '/features/16-announcements': '/effect/02-screen',
+          '/faq/': '/appendix/a-troubleshooting',
+          '/faq/00-quick-answers': '/appendix/a-troubleshooting',
+          '/faq/01-accounts': '/configuration/03-accounts-permissions',
+          '/faq/02-exams': '/effect/04-major-exam',
+          '/faq/03-devices': '/configuration/02-device-binding',
+          '/faq/04-deploy': '/appendix/a-troubleshooting',
+          '/faq/05-data': '/guide/05-backup',
+          '/playbooks/': '/start/02-first-hour',
+          '/playbooks/01-go-live': '/start/02-first-hour',
+          '/playbooks/02-exam-day': '/effect/04-major-exam',
+          '/playbooks/03-holiday': '/configuration/04-classes',
+          '/start/03-contributor': '/appendix/b-local-development',
+          '/start/04-glossary': '/guide/01-introduction',
+          '/start/05-teacher': '/effect/01-index',
+          '/appendix/c-classisland': '/integrations/classisland/01-overview',
+          '/appendix/f-singapore-functions': '/appendix/d-singapore-functions',
+          '/guide/04-source-code': '/guide/vercel/01-source-code',
+          '/guide/05-neon': '/guide/vercel/02-neon',
+          '/guide/06-vercel': '/guide/vercel/03-vercel',
+          '/guide/07-environment': '/guide/vercel/04-environment',
+          '/guide/08-first-deploy': '/guide/vercel/05-first-deploy',
+          '/guide/09-initialization': '/guide/vercel/06-initialization',
+          '/guide/10-acceptance': '/guide/vercel/07-acceptance',
+          '/guide/11-production': '/guide/vercel/08-production',
+          '/guide/12-maintenance': '/guide/vercel/09-maintenance',
+        },
+      },
       sitemap: {
         hostname: 'https://docs.novorahub.top',
-        excludePaths: [
-          '/404.html',
-          '/guide/04-source-code.html',
-          '/guide/05-neon.html',
-          '/guide/06-vercel.html',
-          '/guide/07-environment.html',
-          '/guide/08-first-deploy.html',
-          '/guide/09-initialization.html',
-          '/guide/10-acceptance.html',
-          '/guide/11-production.html',
-          '/guide/12-maintenance.html',
-          '/appendix/f-singapore-functions.html',
-        ],
+        excludePaths: ['/404.html'],
       },
     },
   }),

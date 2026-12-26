@@ -1,4 +1,4 @@
-# 管理设备与绑定
+# 设备与班级绑定
 
 教室大屏显示哪个班级，取决于设备的云端绑定。本页说明绑定、批量清理和远程查看临时考试的方法。
 
@@ -92,6 +92,7 @@ Novora 会为每个浏览器看板生成一个**实例 ID**。ClassIsland 插件
 
 ## 相关
 
-- 模块功能说明：[设备管理](/features/06-devices-module)
-- 设备与大屏常见问题：[设备与大屏](/faq/03-devices)
+- 配置顺序：[系统配置总览](./index.md)
+- 同步异常：[数据同步与离线配置](./01-data-sync.md)
 - 插件配对：[配对与设备绑定](/integrations/classisland/02-pairing)
+- 故障处理：[常见问题与故障排查](/appendix/a-troubleshooting)

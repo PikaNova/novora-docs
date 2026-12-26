@@ -52,7 +52,7 @@
       <nav class="docs-journey" aria-label="文档使用路径">
         <a href="/guide/00-deploy-paths"><strong>01</strong><span>部署</span><small>选路线并上线</small></a>
         <a href="/start/02-first-hour"><strong>02</strong><span>初始化</span><small>完成首次验收</small></a>
-        <a href="/features/01-feature-overview"><strong>03</strong><span>使用</span><small>安排考试与设备</small></a>
+        <a href="/configuration/"><strong>03</strong><span>配置</span><small>账号、班级与设备</small></a>
         <a href="/appendix/e-version-compatibility"><strong>04</strong><span>维护</span><small>升级、备份与排错</small></a>
       </nav>
     </section>
@@ -82,11 +82,11 @@
           <p>完成初始化、管理员密码、恢复密钥、班级绑定与上线验收。</p>
           <span class="docs-route-action">执行检查清单 →</span>
         </a>
-        <a class="docs-route" href="/features/01-feature-overview">
-          <span class="docs-route-code">D-03 · OPERATE</span>
-          <h3>开始日常使用</h3>
-          <p>了解考试安排、周测、教室设备、账号权限与公告等核心模块。</p>
-          <span class="docs-route-action">查看功能手册 →</span>
+        <a class="docs-route" href="/configuration/">
+          <span class="docs-route-code">D-03 · CONFIGURE</span>
+          <h3>配置学校环境</h3>
+          <p>设置账号权限、年级班级、教室设备、数据同步与学校品牌。</p>
+          <span class="docs-route-action">进入系统配置 →</span>
         </a>
         <a class="docs-route" href="/appendix/a-troubleshooting">
           <span class="docs-route-code">D-04 · RECOVER</span>
@@ -105,17 +105,17 @@
       </header>
 
       <div class="docs-section-intro docs-section-intro-wide">
-        <h2 id="library-title">按角色与场景，<br>直接进入手册。</h2>
-        <p>不必按目录从头阅读。选择与你当前职责最接近的入口，再沿章节中的下一步继续。</p>
+        <h2 id="library-title">部署之外，<br>从这里继续。</h2>
+        <p>配置系统、查看实际界面、接入 ClassIsland，或进入开发与版本资料。</p>
       </div>
 
       <div class="docs-index-list">
-        <a href="/admin/"><span>I-01</span><strong>管理员手册</strong><p>按超级管理员、年级管理员、班级管理员和访客划分操作边界。</p><i>→</i></a>
-        <a href="/playbooks/01-go-live"><span>I-02</span><strong>第一次全校上线</strong><p>从上线前两周到上线后一周的准备、演练和验收时间线。</p><i>→</i></a>
-        <a href="/playbooks/02-exam-day"><span>I-03</span><strong>考试当天</strong><p>开考前检查、考试期间处置和收卷后的记录与交接。</p><i>→</i></a>
-        <a href="/effect/01-index"><span>I-04</span><strong>效果预览</strong><p>查看后台、教室大屏、考试编辑、设备管理和 PDF 导出界面。</p><i>→</i></a>
-        <a href="/integrations/"><span>I-05</span><strong>集成与 API</strong><p>ClassIsland 插件配对、数据同步和考试数据接口。</p><i>→</i></a>
-        <a href="/start/03-contributor"><span>I-06</span><strong>源码与开发</strong><p>了解项目结构、本地开发环境和参与贡献的入口。</p><i>→</i></a>
+        <a href="/configuration/"><span>I-01</span><strong>系统配置</strong><p>设置数据同步、设备绑定、账号权限、班级结构和学校品牌。</p><i>→</i></a>
+        <a href="/effect/01-index"><span>I-02</span><strong>效果预览</strong><p>查看后台、教室大屏、考试编辑、设备管理和 PDF 导出界面。</p><i>→</i></a>
+        <a href="/integrations/classisland/01-overview"><span>I-03</span><strong>ClassIsland</strong><p>完成插件安装、配对、设备绑定和考试提醒联动。</p><i>→</i></a>
+        <a href="/integrations/02-api"><span>I-04</span><strong>开发接口</strong><p>查看考试数据接口、鉴权方式、请求参数和返回结构。</p><i>→</i></a>
+        <a href="/appendix/b-local-development"><span>I-05</span><strong>本地开发</strong><p>搭建开发环境，运行项目并了解常用调试入口。</p><i>→</i></a>
+        <a href="/changelog"><span>I-06</span><strong>更新日志</strong><p>查看近期版本变化、升级影响和历史更新汇总。</p><i>→</i></a>
       </div>
     </section>
 
@@ -129,11 +129,11 @@
       <div class="docs-support-copy">
         <p class="docs-label docs-label-signal">WHEN SOMETHING GOES WRONG</p>
         <h2 id="support-title">带上错误信息，<br>更快找到原因。</h2>
-        <p>先查常见问题和故障排查。仍无法解决时，请携带页面错误、Request ID 和必要的环境说明进入交流群，敏感变量必须打码。</p>
+        <p>先按故障排查定位问题。仍无法解决时，请携带页面错误、Request ID 和必要的环境说明进入交流群，敏感变量必须打码。</p>
       </div>
       <div class="docs-support-actions">
-        <a class="docs-button docs-button-signal" href="/faq/"><span>查看常见问题</span><span>→</span></a>
-        <a class="docs-button docs-button-dark-line" href="/appendix/a-troubleshooting"><span>进入故障排查</span><span>→</span></a>
+        <a class="docs-button docs-button-signal" href="/appendix/a-troubleshooting"><span>进入故障排查</span><span>→</span></a>
+        <a class="docs-button docs-button-dark-line" href="/appendix/f-error-reference"><span>查看错误信息</span><span>→</span></a>
         <p>OFFICIAL QQ GROUP <strong>1067566386</strong></p>
       </div>
     </section>

@@ -28,6 +28,6 @@
 
 ## 相关文档
 
-- 批量与导入说明：[其他功能](/features/10-other-features#json-导入导出与-ai-提示词)
-- 周测批量应用：[创建一场周测](/features/09-create-weekly-test#批量应用到其他班级)
-- 大型考试 JSON 导入：[创建一场大型考试](/features/08-create-major-exam#使用-json-导入)
+- 班级批量维护：[年级与班级配置](/configuration/04-classes)
+- 导入前备份：[备份与恢复操作](/guide/05-backup)
+- 保存与冲突处理：[数据同步与离线配置](/configuration/01-data-sync)

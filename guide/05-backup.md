@@ -128,4 +128,4 @@ sha256sum novora-2026-09-13-v2.8.0.dump > novora-2026-09-13-v2.8.0.dump.sha256
 
 - 云端维护流程：[Vercel 日常维护](/guide/vercel/09-maintenance)
 - 本地维护流程：[更新与维护](/guide/local/06-maintenance)
-- 数据存放位置：[数据与备份](/faq/05-data)
+- 数据迁移：[迁移与更换部署方式](/guide/04-migration)

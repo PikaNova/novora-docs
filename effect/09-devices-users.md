@@ -28,6 +28,6 @@
 
 ## 相关文档
 
-- 设备模块：[设备管理](/features/06-devices-module)
-- 用户与权限模块：[用户与权限](/features/07-users-module)
-- 按角色的日常操作：[管理员手册](/admin/)
+- 设备配置：[设备与班级绑定](/configuration/02-device-binding)
+- 用户配置：[账号与权限配置](/configuration/03-accounts-permissions)
+- 班级调整：[年级与班级配置](/configuration/04-classes)

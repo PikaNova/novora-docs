@@ -8,7 +8,8 @@
 | --- | --- |
 | 先把系统跑起来 | [快速部署](/start/01-quick-deploy) |
 | 部署完成后做检查 | [部署后的检查清单](/start/02-first-hour) |
-| 要改代码或参与开发 | [项目快速入门](/start/03-contributor) |
+| 要改代码或参与开发 | [本地开发环境](/appendix/b-local-development) |
+| 要配置账号、班级或设备 | [系统配置](/configuration/) |
 
 ## 一句话选部署方式
 
@@ -17,6 +18,4 @@
 
 完整对比见[选择部署方式](/guide/00-deploy-paths)。
 
-::: tip 遇到不认识的词
-Neon、Deploy Hook、A/B 周、班级访客这些术语，都在[术语表](/start/04-glossary)里有解释。
-:::
+部署涉及的服务和结构见[项目介绍](/guide/01-introduction)，具体环境变量在对应部署章节中说明。

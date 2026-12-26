@@ -28,6 +28,6 @@
 
 ## 相关文档
 
-- 模块说明：[大型考试](/features/03-major-module)
-- 完整操作教程：[创建一场大型考试](/features/08-create-major-exam)
-- 新增的考试记录管理：[考试记录管理](/features/03-major-module#考试记录管理-v2-8-0-新增)
+- 考试记录界面：[考试记录管理](/effect/12-exam-records)
+- 数据同步规则：[数据同步与离线配置](/configuration/01-data-sync)
+- 升级后的操作变化：[版本兼容与升级](/appendix/e-version-compatibility)

@@ -22,6 +22,7 @@ V2.8.0 起，系统设置使用左侧分组导航，右侧显示当前分组内�
 
 ## 相关文档
 
-- 系统设置说明：[其他功能 · 系统设置](/features/10-other-features#系统设置)
+- 系统外观配置：[外观、主题与品牌](/configuration/05-theme-brand)
+- 版本兼容与升级：[版本兼容与升级](/appendix/e-version-compatibility)
 - 云端更新流程：[Vercel 日常维护](/guide/vercel/09-maintenance)
 - 本地更新流程：[更新与维护](/guide/local/06-maintenance)

@@ -16,5 +16,6 @@
 
 ## 相关文档
 
-- PDF 说明：[其他功能 · 考试安排预览和 A4 PDF](/features/10-other-features#考试安排预览和-a4-pdf)
+- 学校图标与品牌信息：[外观、主题与品牌](/configuration/05-theme-brand)
+- PDF 下载异常：[故障排查](/appendix/a-troubleshooting#11-pdf-下载失败)
 - 部署验收中的 PDF 检查项：[部署验收](/guide/vercel/07-acceptance)

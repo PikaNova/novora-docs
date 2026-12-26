@@ -1,4 +1,4 @@
-# 维护年级与班级
+# 年级与班级配置
 
 年级与班级会被考试范围、周测计划、设备绑定和用户权限引用。修改结构前先判断改名、增加还是删除，再按对应步骤操作。
 
@@ -108,7 +108,7 @@
 
 ## 相关
 
-- 模块功能说明：[年级与班级](/features/05-classes-module)
-- 周测批量操作：[创建一场周测](/features/09-create-weekly-test#批量应用到其他班级)
-- 设备重新绑定：[管理设备与绑定](/features/12-manage-devices)
-- 学期切换：[学期切换清单](/admin/05-semester-checklist)
+- 配置顺序：[系统配置总览](./index.md)
+- 账号授权范围：[账号与权限配置](./03-accounts-permissions.md)
+- 设备重新绑定：[设备与班级绑定](./02-device-binding.md)
+- 删除结构前备份：[备份与恢复操作](/guide/05-backup)
