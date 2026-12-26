@@ -114,6 +114,7 @@ export default defineUserConfig({
           { text: '3. 账号与权限', link: '/configuration/03-accounts-permissions' },
           { text: '4. 年级与班级', link: '/configuration/04-classes' },
           { text: '5. 外观、主题与品牌', link: '/configuration/05-theme-brand' },
+          { text: '6. 全量备份配置向导', link: '/configuration/06-backup-guide.md' },
         ],
       },
       {
