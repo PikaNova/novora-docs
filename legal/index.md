@@ -5,7 +5,7 @@ description: Novora NDNS Vercel Integration 的隐私、许可与支持入口。
 
 # 法律与支持
 
-这里集中放置 Novora NDNS Vercel Integration 的公开说明、隐私政策、最终用户许可协议和使用支持入口。
+Novora NDNS 的服务提供方（法律主体）为 **Aonagii**。这里集中放置 Novora NDNS Vercel Integration 的公开说明、隐私政策、最终用户许可协议和使用支持入口。
 
 - [Novora NDNS 服务介绍](/integrations/vercel)
 - [使用 Novora NDNS](/integrations/vercel-guide)

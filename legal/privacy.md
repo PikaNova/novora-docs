@@ -7,7 +7,7 @@ description: Novora NDNS Vercel Integration 的数据处理说明。
 
 **生效日期：2026 年 12 月 31 日**
 
-本政策适用于 Novora NDNS 与 Vercel Integration 相关的授权、Project 绑定、部署状态查看、域名接入和构建事件查询功能。
+Novora NDNS 由 Aonagii（以下简称“我们”）提供。本政策适用于 Novora NDNS 与 Vercel Integration 相关的授权、Project 绑定、部署状态查看、域名接入和构建事件查询功能。
 
 ## 1. 我们处理哪些信息
 
@@ -45,15 +45,22 @@ Novora 不出售你的数据，也不会将授权得到的 Project 信息用于�
 
 你应当只授权需要使用的 Vercel Team 和 Project，并妥善管理拥有项目权限的账号。
 
-## 5. 撤销授权和数据请求
+## 5. 数据保留期限
+
+- **授权关联信息**：授权有效期间，为提供集成服务而保存；在撤销授权、授权失效或解除项目绑定后，相关关联信息最多保留 **90 天**，到期删除或匿名化。保留关联信息不代表继续使用已撤销或失效的授权。
+- **安全审计记录**：自记录生成之日起最多保留 **30 天**，到期删除或匿名化。
+
+## 6. 撤销授权和数据请求
 
 你可以在 Vercel 账号设置中撤销 Novora NDNS 的授权。撤销后，Novora 将停止使用该授权访问 Vercel 资源。
 
 如需查询、更正或删除不再需要的 NDNS 项目关联信息，请通过支持渠道联系我们。为完成安全核验，我们可能要求你提供项目标识或授权关联信息，但不会要求你发送密码或 Access Token。
 
-## 6. 联系方式
+## 7. 联系方式
 
-维护项目：Novora / PikaNova
+项目名称：Novora NDNS
+
+服务提供方（法律主体）：Aonagii
 
 支持邮箱：`novora_service@163.com`
 

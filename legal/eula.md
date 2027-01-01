@@ -7,7 +7,7 @@ description: Novora NDNS Vercel Integration 的使用条款。
 
 **生效日期：2026 年 12 月 31 日**
 
-使用 Novora NDNS 或完成 Vercel Integration 授权，即表示你有权代表相关组织使用目标 Vercel Project，并同意本协议。
+本协议适用于 Aonagii 提供的 Novora NDNS 集成服务。使用 Novora NDNS 或完成 Vercel Integration 授权，即表示你有权代表相关组织使用目标 Vercel Project，并同意本协议。
 
 ## 1. 服务内容
 
@@ -58,7 +58,9 @@ Novora 可能根据服务变化更新本协议。更新后的版本会发布在�
 
 ## 8. 联系方式
 
-维护项目：Novora / PikaNova
+项目名称：Novora NDNS
+
+服务提供方（法律主体）：Aonagii
 
 支持邮箱：`novora_service@163.com`
 
