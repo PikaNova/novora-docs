@@ -7,7 +7,7 @@ description: Novora NDNS Vercel Integration 的数据处理说明。
 
 **生效日期：2026 年 12 月 31 日**
 
-Novora NDNS 由 Aonagii（以下简称“我们”）提供。本政策适用于 Novora NDNS 与 Vercel Integration 相关的授权、Project 绑定、部署状态查看、域名接入和构建事件查询功能。
+Novora NDNS 由 Aonagi（以下简称“我们”）提供。本政策适用于 Novora NDNS 与 Vercel Integration 相关的授权、Project 绑定、部署状态查看、域名接入和构建事件查询功能。
 
 ## 1. 我们处理哪些信息
 
@@ -60,7 +60,7 @@ Novora 不出售你的数据，也不会将授权得到的 Project 信息用于�
 
 项目名称：Novora NDNS
 
-服务提供方（法律主体）：Aonagii
+服务提供方（法律主体）：Aonagi
 
 支持邮箱：`novora_service@163.com`
 
