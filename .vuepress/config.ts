@@ -39,6 +39,7 @@ export default defineUserConfig({
     navbar: [
       { text: '首页', link: '/' },
       { text: '部署', link: '/guide/00-deploy-paths' },
+      { text: 'Vercel 集成', link: '/integrations/vercel' },
       { text: '系统配置', link: '/configuration/' },
       { text: '效果预览', link: '/effect/01-index' },
       { text: '维护与排错', link: '/appendix/a-troubleshooting' },
@@ -132,6 +133,8 @@ export default defineUserConfig({
           { text: '3. 接口与兼容', link: '/integrations/classisland/03-api' },
           { text: '4. 插件问题排查', link: '/integrations/classisland/04-faq' },
           { text: '考试数据接口', link: '/integrations/02-api' },
+          { text: 'Novora NDNS · Vercel Integration', link: '/integrations/vercel' },
+          { text: '使用 Novora NDNS', link: '/integrations/vercel-guide' },
           { text: '本地开发环境', link: '/appendix/b-local-development' },
         ],
       },
@@ -148,6 +151,16 @@ export default defineUserConfig({
         ],
       },
       {
+        text: '法律与支持',
+        collapsible: true,
+        children: [
+          { text: '法律与支持', link: '/legal/' },
+          { text: '隐私政策', link: '/legal/privacy' },
+          { text: '最终用户许可协议', link: '/legal/eula' },
+          { text: 'Vercel 集成使用文档', link: '/integrations/vercel-guide' },
+        ],
+      },
+      {
         text: '更新日志',
         collapsible: true,
         children: [{ text: '版本记录', link: '/changelog' }],
@@ -157,7 +170,7 @@ export default defineUserConfig({
     toc: { levels: [2, 3] },
     lastUpdated: true,
     pageInfo: ['Date', 'ReadingTime'],
-    footer: 'Novora 部署、配置与维护文档',
+    footer: 'Novora 部署、配置、维护与 Vercel Integration 文档',
     copyright: 'Novora 官方项目文档',
     displayFooter: true,
     plugins: {
