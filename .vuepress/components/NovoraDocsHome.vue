@@ -10,7 +10,7 @@
         <div class="docs-hero-layout">
           <div class="docs-hero-copy">
             <p class="docs-eyebrow">部署 · 配置 · 维护</p>
-            <h1 id="docs-home-title"><span class="docs-title-line">从第一次部署，</span><br><em class="docs-title-line">到每天稳定运行。</em></h1>
+            <h1 id="docs-home-title"><span class="docs-title-line">把系统部署好，</span><br><em class="docs-title-line">让考试顺利进行。</em></h1>
             <p class="docs-hero-lead">Novora 的完整操作指南。选择你现在要完成的任务，直接进入对应的步骤和检查清单。</p>
             <div class="docs-hero-actions">
               <a class="docs-button docs-button-primary" href="/start/01-quick-deploy">开始部署 <span>↗</span></a>
