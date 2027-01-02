@@ -27,5 +27,5 @@ Novora 的考试数据提供两种接入方式：
 
 ## 部署维护集成
 
-- [Novora Updates：仓库更新](./novora-updates/index.md)：独立 GitHub 与 Vercel 授权、更新 PR、Preview 审查及生产部署跟踪。独立应用正在申请与接入，开放状态见服务介绍。
+- [Novora Updates：仓库更新](./novora-updates/index.md)：独立 GitHub 与 Vercel 授权、更新 PR、Preview 审查及生产部署跟踪。操作步骤和接入进度见服务介绍，Vercel 申请材料也集中于该页。
 - [Novora NDNS：域名服务](./vercel.md)：域名接入与验证。与 Novora Updates 分开授权，申请域名不是仓库更新的前提。

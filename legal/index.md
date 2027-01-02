@@ -1,11 +1,13 @@
 ---
 title: 法律与支持
-description: Novora NDNS Vercel Integration 的隐私、许可与支持入口。
+description: 按 Novora Updates 与 Novora NDNS 分开的隐私、许可与支持入口。
 ---
 
 # 法律与支持
 
-Novora NDNS 的服务提供方（法律主体）为 **Aonagi**。这里集中放置 Novora NDNS Vercel Integration 的公开说明、隐私政策、最终用户许可协议和使用支持入口。
+Novora Updates 和 Novora NDNS 的服务提供方（法律主体）为 **Aonagi**。请按使用的服务选择对应文档；两套应用分别授权，条款不互相替代。
+
+## Novora NDNS：域名服务
 
 - [Novora NDNS 服务介绍](/integrations/vercel)
 - [使用 Novora NDNS](/integrations/vercel-guide)
@@ -16,7 +18,7 @@ Novora NDNS 的服务提供方（法律主体）为 **Aonagi**。这里集中放
 
 ## Novora Updates：独立仓库更新服务
 
-Novora Updates 使用独立的 GitHub/Vercel 授权，不沿用上述 NDNS 条款。独立应用目前仍在申请与接入中，详情见[服务介绍](/integrations/novora-updates/)。
+Novora Updates 使用独立的 GitHub/Vercel 授权，不沿用上述 NDNS 条款。接入进度与申请资料见[服务介绍](/integrations/novora-updates/)。
 
 - [使用文档](/integrations/novora-updates/guide)
 - [支持与反馈](/integrations/novora-updates/support)

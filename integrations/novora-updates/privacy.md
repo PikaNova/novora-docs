@@ -7,7 +7,7 @@ description: 独立仓库更新服务对授权信息、源码、任务和部署�
 
 **发布与更新日期：2027 年 1 月 2 日**
 
-服务提供方为 **Aonagi**（以下称“我们”）。本政策适用于 Novora Updates 仓库更新服务，不代替 [Novora NDNS 的隐私政策](/legal/privacy)。独立 Vercel 应用仍在申请与接入中；本文说明该服务启用后的数据处理范围。浏览本页不会替你安装应用或授权访问仓库。
+服务提供方为 **Aonagi**（以下称“我们”）。本政策适用于 Novora Updates 仓库更新服务，不代替 [Novora NDNS 的隐私政策](/legal/privacy)。服务范围与接入进度见[服务介绍](./index.md)。
 
 ## 我们处理什么、为什么处理
 
@@ -48,3 +48,5 @@ GitHub 与 Vercel 分别授权。Vercel 仅申请安装信息、项目和部署�
 如需查询、更正、解除关联或删除信息，请联系 [novora_service@163.com](mailto:novora_service@163.com)。我们会核验请求权限，说明处理结果或必要保留原因，不要求提供密码、Token 或数据库凭据。联系方式与安全反馈见[支持页面](./support.md)。
 
 后续数据用途或权限范围发生实质变化时，我们会更新本页，并在需要时重新请求授权。
+
+[服务介绍与申请资料](./index.md) · [使用文档](./guide.md) · [支持与反馈](./support.md) · [使用协议 / EULA](./terms.md)
