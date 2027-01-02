@@ -39,7 +39,10 @@ export default defineUserConfig({
     navbar: [
       { text: '首页', link: '/' },
       { text: '部署', link: '/guide/00-deploy-paths' },
-      { text: 'Vercel 集成', link: '/integrations/vercel' },
+      { text: 'Vercel 集成', children: [
+        { text: 'Novora Updates · 仓库更新', link: '/integrations/novora-updates/' },
+        { text: 'Novora NDNS · 域名服务', link: '/integrations/vercel' },
+      ] },
       { text: '系统配置', link: '/configuration/' },
       { text: '效果预览', link: '/effect/01-index' },
       { text: '维护与排错', link: '/appendix/a-troubleshooting' },
@@ -135,6 +138,8 @@ export default defineUserConfig({
           { text: '考试数据接口', link: '/integrations/02-api' },
           { text: 'Novora NDNS · Vercel Integration', link: '/integrations/vercel' },
           { text: '使用 Novora NDNS', link: '/integrations/vercel-guide' },
+          { text: 'Novora Updates · 仓库更新', link: '/integrations/novora-updates/' },
+          { text: 'Novora Updates 使用文档', link: '/integrations/novora-updates/guide' },
           { text: '本地开发环境', link: '/appendix/b-local-development' },
         ],
       },
@@ -158,6 +163,9 @@ export default defineUserConfig({
           { text: '隐私政策', link: '/legal/privacy' },
           { text: '最终用户许可协议', link: '/legal/eula' },
           { text: 'Vercel 集成使用文档', link: '/integrations/vercel-guide' },
+          { text: 'Novora Updates 支持', link: '/integrations/novora-updates/support' },
+          { text: 'Novora Updates 隐私政策', link: '/integrations/novora-updates/privacy' },
+          { text: 'Novora Updates 使用协议', link: '/integrations/novora-updates/terms' },
         ],
       },
       {

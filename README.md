@@ -14,6 +14,7 @@
 
 **官方问题反馈与部署交流群：`1067566386`**
 
+- [Novora Updates：仓库更新与申请材料](./integrations/novora-updates/index.md)
 - [选择部署方式](./guide/00-deploy-paths.md)
 - [系统配置](./configuration/index.md)
 - [效果预览](./effect/01-index.md)

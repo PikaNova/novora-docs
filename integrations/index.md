@@ -1,6 +1,6 @@
 # 集成与 API
 
-Novora 提供两种接入方式：
+Novora 的考试数据提供两种接入方式：
 
 | 接入方式 | 用途 | 适用对象 |
 | --- | --- | --- |
@@ -24,3 +24,8 @@ Novora 提供两种接入方式：
 ## 版本兼容
 
 插件和接口在 v2.7 / v2.8 保持兼容。升级 Novora 主程序后，插件不需要同步升级，也不需要重新配对。完整说明见[版本兼容与升级](/appendix/e-version-compatibility#classisland-插件兼容)。
+
+## 部署维护集成
+
+- [Novora Updates：仓库更新](./novora-updates/index.md)：独立 GitHub 与 Vercel 授权、更新 PR、Preview 审查及生产部署跟踪。独立应用正在申请与接入，开放状态见服务介绍。
+- [Novora NDNS：域名服务](./vercel.md)：域名接入与验证。与 Novora Updates 分开授权，申请域名不是仓库更新的前提。
